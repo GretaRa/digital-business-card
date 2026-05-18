@@ -1,0 +1,19 @@
+import { FaLinkedin } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
+
+export default function Info (){
+  return(
+    <header>
+      <img className="profile-img" src="src/assets/profile_picture.jpg"/>
+      <div className="info">
+        <h1 id="name">Greta Rakauskaite</h1>
+        <h2 id="job-title">Frontend Developer</h2>
+        <h3 id="website-link">portfolio.website</h3>
+        <div className="link-buttons">
+          <button id="email-btn" type="button"><a href=""><MdEmail />Email</a></button>
+          <button id="linkedin-btn" type="button"><a href=""><FaLinkedin />LinkedIn</a></button>
+        </div>
+      </div>
+    </header>
+  )
+}

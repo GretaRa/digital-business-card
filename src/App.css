@@ -1,0 +1,94 @@
+body{
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #23252C;
+  padding-top: 44px;
+  font-family: 'Inter', sans-serif;
+}
+
+a{
+  text-decoration: none;
+}
+
+.container{
+  background-color: #1A1B21;
+  color: #ffffff;
+  border-radius: 10px;
+  max-width: 317px;
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-img{
+  max-width: 317px;
+  border-radius: 10px 10px 0 0;
+}
+
+#name{
+  margin: 0;
+  font-size: 1.563rem;
+  font-weight: bold;
+}
+
+.info{
+  padding: 25px 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+#job-title,
+#website-link{
+    font-weight: 400;
+    margin: 0;
+}
+
+#job-title{
+  font-size: 0.8rem;
+  color: #f1c481;
+  padding-top: 6px;
+}
+
+#website-link{
+  font-size: 0.64rem;
+  color: #F5F5F5;
+  padding-top: 8px;
+}
+
+.link-buttons{
+  display: flex;
+  gap: 17px;
+  padding-top: 15px;
+}
+
+.link-buttons > button{
+  font-size: 0.875rem;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 6px;
+}
+
+.link-buttons > button a{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#email-btn a{
+  color: #4A4E74;
+}
+
+#linkedin-btn{
+  background-color: #5093E2;
+}
+
+#linkedin-btn a{
+  color: #ffffff;
+}
