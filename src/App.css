@@ -16,8 +16,17 @@ a{
   background-color: #1A1B21;
   color: #ffffff;
   border-radius: 10px;
-  max-width: 317px;
+  max-width: 385px;
 }
+
+.info,
+.about{
+  padding: 25px 35px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Info component */
 
 header{
   display: flex;
@@ -26,22 +35,19 @@ header{
 }
 
 .profile-img{
-  max-width: 317px;
+  max-width: 385px;
   border-radius: 10px 10px 0 0;
 }
 
 #name{
   margin: 0;
-  font-size: 1.563rem;
+  font-size: 1.8rem;
   font-weight: bold;
+  letter-spacing: 0.03em;
 }
 
 .info{
-  padding: 25px 35px;
-  display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: space-evenly;
 }
 
 #job-title,
@@ -51,13 +57,13 @@ header{
 }
 
 #job-title{
-  font-size: 0.8rem;
+  font-size: 1.1rem;
   color: #f1c481;
   padding-top: 6px;
 }
 
 #website-link{
-  font-size: 0.64rem;
+  font-size: 0.9rem;
   color: #F5F5F5;
   padding-top: 8px;
 }
@@ -69,7 +75,7 @@ header{
 }
 
 .link-buttons > button{
-  font-size: 0.875rem;
+  font-size: 1.1rem;
   padding: 9px 18px;
   border: none;
   border-radius: 6px;
@@ -91,4 +97,19 @@ header{
 
 #linkedin-btn a{
   color: #ffffff;
+}
+
+/* About component */
+
+.title{
+  font-size: 1.4rem;
+  margin: 0;
+  font-weight: bold;
+}
+
+.about-text{
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+  padding-top: 10px;
 }
