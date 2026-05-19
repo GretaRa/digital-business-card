@@ -20,13 +20,16 @@ a{
 }
 
 .info,
-.about{
-  padding: 25px 35px;
+.about,
+.interests{
   display: flex;
   flex-direction: column;
 }
 
-/* Info component */
+.info,
+.about{
+  padding: 25px 35px 0 35px;
+}
 
 header{
   display: flex;
@@ -99,17 +102,19 @@ header{
   color: #ffffff;
 }
 
-/* About component */
-
 .title{
   font-size: 1.4rem;
   margin: 0;
   font-weight: bold;
 }
 
-.about-text{
+.text{
   font-size: 1rem;
   line-height: 1.5;
   margin: 0;
   padding-top: 10px;
+}
+
+.interests{
+  padding: 25px 35px 50px 35px;
 }
