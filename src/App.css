@@ -72,7 +72,8 @@ header{
 }
 
 #website-link:hover,
-button:hover{
+button:hover,
+.social-icon:hover{
   scale: 1.1;
 }
 
@@ -126,4 +127,16 @@ button:hover{
 
 .interests{
   padding: 25px 35px 50px 35px;
+}
+
+footer{
+  background-color: #161619;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.social-icon{
+  color: #918E9B;
+  font-size: 2.7rem;
 }
