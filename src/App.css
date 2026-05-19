@@ -71,6 +71,15 @@ header{
   padding-top: 8px;
 }
 
+#website-link:hover,
+button:hover{
+  scale: 1.1;
+}
+
+#website-link:hover{
+  text-decoration: underline;
+}
+
 .link-buttons{
   display: flex;
   gap: 17px;

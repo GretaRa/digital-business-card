@@ -8,7 +8,7 @@ export default function Info (){
       <div className="info">
         <h1 id="name">Greta Rakauskaite</h1>
         <h2 id="job-title">Frontend Developer</h2>
-        <h3 id="website-link">portfolio.website</h3>
+        <a href="#" id="website-link">portfolio.website</a>
         <div className="link-buttons">
           <button id="email-btn" type="button"><a href=""><MdEmail />Email</a></button>
           <button id="linkedin-btn" type="button"><a href=""><FaLinkedin />LinkedIn</a></button>
